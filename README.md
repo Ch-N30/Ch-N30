@@ -1,38 +1,29 @@
-# Nikolay Chunikhin
+![Nikolay Chunikhin · Mobile Developer · iOS, Android and cross-platform](assets/profile-banner.svg)
 
-iOS Engineer with 4+ years of commercial experience building fintech, retail, e-commerce, loyalty, and B2B products.
+I build native iOS apps with UIKit and SwiftUI, native Android apps with Jetpack Compose, and cross-platform apps with Kotlin Multiplatform and Flutter.
 
-I build modular mobile applications with UIKit and SwiftUI, migrate legacy codebases, and develop Kotlin Multiplatform shared layers when a shared domain and data layer provides real product value. I take features from technical design and API integration through release support and production maintenance.
+Most of my commercial work has been on iOS, across mobile banking, brokerage, retail loyalty, e-commerce, and B2B products. I’ve built features, integrated APIs, migrated legacy screens, and supported production releases. I also gained experience in healthcare technology during a mobile development internship at MedRocket.
 
-## Focus
+## Languages
 
-- Modular iOS applications, reusable feature modules, and design systems
-- UIKit and SwiftUI integration in established codebases
-- Kotlin Multiplatform shared layers and Swift/Kotlin interoperability
-- Legacy migrations, testable architecture, and asynchronous code modernization
-- REST, WebSocket, caching, deep links, and production-quality delivery
+![Swift, Kotlin and Dart](assets/language-badges.svg)
 
 ## Technology
 
 | Area | Stack |
 | --- | --- |
-| iOS | Swift, UIKit, SwiftUI, Auto Layout, UICollectionView, Diffable Data Source, WKWebView |
-| Cross-platform | Kotlin Multiplatform, Compose Multiplatform, StateFlow, Coroutines, SQLDelight |
-| Architecture | MVVM, VIPER, Clean Architecture, Coordinator, Router, UDF, Repository Pattern, Dependency Injection, Swinject |
-| Async and data | async/await, Combine, GCD, REST API, URLSession, Moya, WebSocket, URLSessionWebSocketTask, Core Data, Keychain, UserDefaults, URLCache |
-| Quality and delivery | XCTest, Unit Testing, SwiftLint, SwiftFormat, Instruments, Firebase Crashlytics, Swift Package Manager, CocoaPods, Git, GitLab CI/CD |
+| iOS | UIKit, SwiftUI, SnapKit, Auto Layout, Combine, Swift Concurrency, Diffable Data Source |
+| Android | Jetpack Compose, Hilt |
+| Cross-platform | Kotlin Multiplatform, Compose Multiplatform, Flutter |
+| Networking and storage | REST APIs, WebSocket, URLSession, Moya, Ktor, Dio, Core Data, SQLDelight, Keychain |
+| Testing and delivery | XCTest, Swift Testing, JUnit, Compose UI Tests, Flutter widget tests, Instruments, Swift Package Manager, GitLab CI/CD |
 
 ## Selected Work
 
-- [LoGGer](https://github.com/Ch-N30/LoGGer) - Swift-first logging library with composable filters, formatters, async destinations, and Swift Package Manager distribution.
-- [MalevichUI](https://github.com/Ch-N30/MalevichUI) - Cross-framework design system with a shared core for UIKit and SwiftUI.
-- [ios-code-style](https://github.com/Ch-N30/ios-code-style) - Versioned SwiftLint presets for consistent iOS code quality across projects.
-
-## Background
-
-Commercial iOS development across mobile banking, brokerage, retail loyalty, e-commerce, and B2B construction-management products. Experienced in feature delivery, code review, release support, and gradual modernization of production applications.
+- [Weather App](https://github.com/Ch-N30/Test_weather) — Cross-platform Flutter app with city search, saved locations, and a five-day forecast. Android target included.
+- [LoGGer](https://github.com/Ch-N30/LoGGer) — Swift logging library with composable filters, formatters, and asynchronous destinations.
+- [ios-code-style](https://github.com/Ch-N30/ios-code-style) — Versioned SwiftLint presets for consistent iOS code quality across projects.
 
 ## Contact
 
 - [Telegram](https://t.me/chunikhin_ios)
-- [GitHub](https://github.com/Ch-N30)
